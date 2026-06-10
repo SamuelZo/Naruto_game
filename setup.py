@@ -3,15 +3,15 @@ import cx_Freeze
 executaveis = [ 
                cx_Freeze.Executable(
                    script="main.py", 
-                   icon="assets/icone.ico",
-                    target_name="IronManMarcao.exe"
+                   icon="bases/icone.png",
+                    target_name="Naruto_game.exe"
                    ) ]
 cx_Freeze.setup(
-    name = "Iron Man",
+    name = "Naruto game",
     options={
         "build_exe":{
             "packages":["pygame"],
-            "include_files":["assets","recursos"]
+            "include_files":["bases","recursos","log.dat"]
         }
     }, executables = executaveis
 )

@@ -1,0 +1,5 @@
+setup.py
+Naruto_game.egg-info/PKG-INFO
+Naruto_game.egg-info/SOURCES.txt
+Naruto_game.egg-info/dependency_links.txt
+Naruto_game.egg-info/top_level.txt
