@@ -1,4 +1,5 @@
 # Naruto Game
+<<<<<<< HEAD
 
 Samuel Andrius Zortea
 RA:1137287
@@ -13,3 +14,4 @@ Naruto Game é um jogo desenvolvido em Python utilizando a biblioteca Pygame. O 
 * GitHub
 * cx_Freeze
 
+=======
