@@ -1,5 +1,4 @@
 # Naruto Game
-<<<<<<< HEAD
 
 Samuel Andrius Zortea
 RA:1137287
